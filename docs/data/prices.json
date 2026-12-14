@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T08:54:55.436989+00:00",
+  "last_updated": "2026-12-14T09:12:00.429437+00:00",
   "entries": {
     "ad5kqspd": {
       "urls": {
@@ -3453,6 +3453,11 @@
           "all_time_low_date": "2026-03-23",
           "history": [
             {
+              "date": "2026-12-14",
+              "price": null,
+              "available": false
+            },
+            {
               "date": "2026-12-13",
               "price": null,
               "available": false
@@ -4739,7 +4744,7 @@
             }
           ],
           "last_error": {
-            "date": "2026-12-13",
+            "date": "2026-12-14",
             "error": "Failed to fetch page after retries (HTTPError: 429 Client Error: Too Many Requests for url: https://3dcaststore.com.au/collections/resin-3d-print-cleaning/products/monocure3d-resinaway-resin-3d-print-cleaner-icy-mint-scent)"
           }
         }
@@ -4760,6 +4765,11 @@
           "all_time_low_date": "2026-03-23",
           "history": [
             {
+              "date": "2026-12-14",
+              "price": null,
+              "available": false
+            },
+            {
               "date": "2026-12-13",
               "price": null,
               "available": false
@@ -6046,7 +6056,7 @@
             }
           ],
           "last_error": {
-            "date": "2026-12-13",
+            "date": "2026-12-14",
             "error": "Failed to fetch page after retries (HTTPError: 429 Client Error: Too Many Requests for url: https://3dcaststore.com.au/collections/resin-3d-print-cleaning/products/monocure3d-rinseoff)"
           }
         }
@@ -6066,6 +6076,11 @@
           "all_time_low": 269.0,
           "all_time_low_date": "2026-10-01",
           "history": [
+            {
+              "date": "2026-12-14",
+              "price": 269.0,
+              "available": true
+            },
             {
               "date": "2026-12-13",
               "price": null,
@@ -6526,11 +6541,7 @@
               "price": 299.0,
               "available": true
             }
-          ],
-          "last_error": {
-            "date": "2026-12-13",
-            "error": "Failed to fetch page after retries (HTTPError: 429 Client Error: Too Many Requests for url: https://au.elegoo.com/collections/elegoo-mercury-washing-and-curing-station/products/elegoo-wash-and-cure-station-3-0-for-resin-3d-printers)"
-          }
+          ]
         }
       },
       "best_current_price": 269.0,
@@ -6548,6 +6559,11 @@
           "all_time_low": 649.0,
           "all_time_low_date": "2026-09-14",
           "history": [
+            {
+              "date": "2026-12-14",
+              "price": null,
+              "available": false
+            },
             {
               "date": "2026-12-13",
               "price": null,
@@ -6975,7 +6991,7 @@
             }
           ],
           "last_error": {
-            "date": "2026-12-13",
+            "date": "2026-12-14",
             "error": "Failed to fetch page after retries (HTTPError: 429 Client Error: Too Many Requests for url: https://www.jbhifi.com.au/products/remarkable-paper-pure-with-marker)"
           }
         }
@@ -6995,6 +7011,11 @@
           "all_time_low": 769.0,
           "all_time_low_date": "2026-09-18",
           "history": [
+            {
+              "date": "2026-12-14",
+              "price": null,
+              "available": false
+            },
             {
               "date": "2026-12-13",
               "price": null,
@@ -7402,7 +7423,7 @@
             }
           ],
           "last_error": {
-            "date": "2026-12-13",
+            "date": "2026-12-14",
             "error": "Failed to fetch page after retries (HTTPError: 429 Client Error: Too Many Requests for url: https://www.jbhifi.com.au/products/remarkable-paper-pure-with-marker-plus-and-sleeve-folio-polymerweave-mist-green)"
           }
         }
@@ -8781,6 +8802,11 @@
           "all_time_low_date": "2026-10-30",
           "history": [
             {
+              "date": "2026-12-14",
+              "price": null,
+              "available": false
+            },
+            {
               "date": "2026-12-13",
               "price": null,
               "available": false
@@ -9002,7 +9028,7 @@
             }
           ],
           "last_error": {
-            "date": "2026-12-13",
+            "date": "2026-12-14",
             "error": "Failed to fetch page after retries (HTTPError: 429 Client Error: Too Many Requests for url: https://www.jbhifi.com.au/products/nintendo-switch-2-pro-controller)"
           }
         },
@@ -9014,6 +9040,11 @@
           "all_time_low_date": null,
           "history": [
             {
+              "date": "2026-12-14",
+              "price": null,
+              "available": false
+            },
+            {
               "date": "2026-12-13",
               "price": null,
               "available": false
@@ -9235,7 +9266,7 @@
             }
           ],
           "last_error": {
-            "date": "2026-12-13",
+            "date": "2026-12-14",
             "error": "Failed to fetch page after retries (HTTPError: 403 Client Error: Forbidden for url: https://www.ebgames.com.au/product/nintendo-switch-2/325319-nintendo-switch-2-pro-controller)"
           }
         },
@@ -9246,6 +9277,11 @@
           "all_time_low": 94.0,
           "all_time_low_date": "2026-11-20",
           "history": [
+            {
+              "date": "2026-12-14",
+              "price": 109.0,
+              "available": true
+            },
             {
               "date": "2026-12-13",
               "price": 109.0,
@@ -9476,6 +9512,11 @@
           "all_time_low_date": null,
           "history": [
             {
+              "date": "2026-12-14",
+              "price": null,
+              "available": false
+            },
+            {
               "date": "2026-12-13",
               "price": null,
               "available": false
@@ -9697,7 +9738,7 @@
             }
           ],
           "last_error": {
-            "date": "2026-12-13",
+            "date": "2026-12-14",
             "error": "Could not extract price from page"
           }
         },
@@ -9708,6 +9749,11 @@
           "all_time_low": 119.0,
           "all_time_low_date": "2026-10-30",
           "history": [
+            {
+              "date": "2026-12-14",
+              "price": 119.0,
+              "available": true
+            },
             {
               "date": "2026-12-13",
               "price": 119.0,
@@ -9938,6 +9984,11 @@
           "all_time_low_date": null,
           "history": [
             {
+              "date": "2026-12-14",
+              "price": null,
+              "available": false
+            },
+            {
               "date": "2026-12-13",
               "price": null,
               "available": false
@@ -10159,7 +10210,7 @@
             }
           ],
           "last_error": {
-            "date": "2026-12-13",
+            "date": "2026-12-14",
             "error": "Could not extract price from page"
           }
         }
@@ -10180,6 +10231,11 @@
           "all_time_low_date": null,
           "history": [
             {
+              "date": "2026-12-14",
+              "price": null,
+              "available": false
+            },
+            {
               "date": "2026-12-13",
               "price": null,
               "available": false
@@ -10401,7 +10457,7 @@
             }
           ],
           "last_error": {
-            "date": "2026-12-13",
+            "date": "2026-12-14",
             "error": "Failed to fetch page after retries (HTTPError: 429 Client Error: Too Many Requests for url: https://www.jbhifi.com.au/products/nintendo-switch-2-pro-controller-the-legend-of-zelda-40th-anniversary-edition)"
           }
         },
@@ -10413,6 +10469,11 @@
           "all_time_low_date": null,
           "history": [
             {
+              "date": "2026-12-14",
+              "price": null,
+              "available": false
+            },
+            {
               "date": "2026-12-13",
               "price": null,
               "available": false
@@ -10634,7 +10695,7 @@
             }
           ],
           "last_error": {
-            "date": "2026-12-13",
+            "date": "2026-12-14",
             "error": "Failed to fetch page after retries (HTTPError: 403 Client Error: Forbidden for url: https://www.ebgames.com.au/product/nintendo-switch-2/384138-nintendo-switch-2-pro-controller-the-legend-of-zelda-40th-anniversary-edition)"
           }
         },
@@ -10646,6 +10707,11 @@
           "all_time_low_date": null,
           "history": [
             {
+              "date": "2026-12-14",
+              "price": null,
+              "available": false
+            },
+            {
               "date": "2026-12-13",
               "price": null,
               "available": false
@@ -10867,7 +10933,7 @@
             }
           ],
           "last_error": {
-            "date": "2026-12-13",
+            "date": "2026-12-14",
             "error": "Failed to fetch page after retries (HTTPError: 404 Client Error: Not Found for url: https://www.officeworks.com.au/shop/officeworks/p/nintendo-switch-2-pro-controller-zelda-40th-anniv-edition-ns2ctrlzel)"
           }
         },
@@ -10878,6 +10944,11 @@
           "all_time_low": 129.95,
           "all_time_low_date": "2026-10-30",
           "history": [
+            {
+              "date": "2026-12-14",
+              "price": null,
+              "available": false
+            },
             {
               "date": "2026-12-13",
               "price": 139.95,
@@ -11098,7 +11169,11 @@
               "price": 129.95,
               "available": true
             }
-          ]
+          ],
+          "last_error": {
+            "date": "2026-12-14",
+            "error": "Failed to fetch page after retries (HTTPError: 429 Client Error: Too Many Requests for url: https://www.cityofgames.com.au/products/nintendo-switch-2-pro-controller-the-legend-of-zelda-40th-anniversary-edition)"
+          }
         }
       },
       "best_current_price": 139.95,
@@ -11262,6 +11337,11 @@
           "all_time_low_date": null,
           "history": [
             {
+              "date": "2026-12-14",
+              "price": null,
+              "available": false
+            },
+            {
               "date": "2026-12-13",
               "price": null,
               "available": false
@@ -11433,7 +11513,7 @@
             }
           ],
           "last_error": {
-            "date": "2026-12-13",
+            "date": "2026-12-14",
             "error": "Failed to fetch page after retries (HTTPError: 403 Client Error: Forbidden for url: https://www.lego.com/en-au/product/60470)"
           }
         },
@@ -11445,6 +11525,11 @@
           "all_time_low_date": null,
           "history": [
             {
+              "date": "2026-12-14",
+              "price": null,
+              "available": false
+            },
+            {
               "date": "2026-12-13",
               "price": null,
               "available": false
@@ -11616,7 +11701,7 @@
             }
           ],
           "last_error": {
-            "date": "2026-12-13",
+            "date": "2026-12-14",
             "error": "Failed to fetch page after retries (HTTPError: 403 Client Error: Forbidden for url: https://lego.bricksmegastore.com/products/lego-city-explorers-arctic-polar-express-train)"
           }
         },
@@ -11627,6 +11712,11 @@
           "all_time_low": 207.2,
           "all_time_low_date": "2026-11-23",
           "history": [
+            {
+              "date": "2026-12-14",
+              "price": 259.0,
+              "available": true
+            },
             {
               "date": "2026-12-13",
               "price": 259.0,
@@ -11807,6 +11897,11 @@
           "all_time_low_date": null,
           "history": [
             {
+              "date": "2026-12-14",
+              "price": null,
+              "available": false
+            },
+            {
               "date": "2026-12-13",
               "price": null,
               "available": false
@@ -11978,7 +12073,7 @@
             }
           ],
           "last_error": {
-            "date": "2026-12-13",
+            "date": "2026-12-14",
             "error": "Could not extract price from page"
           }
         },
@@ -11990,6 +12085,11 @@
           "all_time_low_date": null,
           "history": [
             {
+              "date": "2026-12-14",
+              "price": null,
+              "available": false
+            },
+            {
               "date": "2026-12-13",
               "price": null,
               "available": false
@@ -12161,7 +12261,7 @@
             }
           ],
           "last_error": {
-            "date": "2026-12-13",
+            "date": "2026-12-14",
             "error": "Failed to fetch page after retries (HTTPError: 403 Client Error: Forbidden for url: https://www.theiconic.com.au/60470-explorers-arctic-polar-express-train-2679756.html)"
           }
         }
@@ -12181,6 +12281,11 @@
           "all_time_low": 299.0,
           "all_time_low_date": "2026-11-26",
           "history": [
+            {
+              "date": "2026-12-14",
+              "price": 479.0,
+              "available": true
+            },
             {
               "date": "2026-12-13",
               "price": 479.0,
@@ -12281,6 +12386,11 @@
           "all_time_low_date": "2026-11-26",
           "history": [
             {
+              "date": "2026-12-14",
+              "price": 479.0,
+              "available": true
+            },
+            {
               "date": "2026-12-13",
               "price": null,
               "available": false
@@ -12370,11 +12480,7 @@
               "price": 299.0,
               "available": true
             }
-          ],
-          "last_error": {
-            "date": "2026-12-13",
-            "error": "Failed to fetch page after retries (HTTPError: 429 Client Error: Too Many Requests for url: https://www.jbhifi.com.au/products/samsung-galaxy-tab-a11-11-wi-fi-128gb-grey)"
-          }
+          ]
         },
         "https://www.mwave.com.au/products/samsung-galaxy-tab-a11-tablet-128gb-wifi-grey-ac94905": {
           "label": "Mwave",
@@ -12383,6 +12489,11 @@
           "all_time_low": 279.0,
           "all_time_low_date": "2026-11-26",
           "history": [
+            {
+              "date": "2026-12-14",
+              "price": null,
+              "available": false
+            },
             {
               "date": "2026-12-13",
               "price": 419.0,
@@ -12473,7 +12584,11 @@
               "price": 279.0,
               "available": true
             }
-          ]
+          ],
+          "last_error": {
+            "date": "2026-12-14",
+            "error": "Failed to fetch page after retries (HTTPError: 429 Client Error: Too Many Requests for url: https://www.mwave.com.au/products/samsung-galaxy-tab-a11-tablet-128gb-wifi-grey-ac94905)"
+          }
         },
         "https://www.thegoodguys.com.au/samsung-galaxy-tab-a11-plus-wi-fi-6gb-128gb-grey-sm-x230nzaaxsa": {
           "label": "The Good Guys",
@@ -12482,6 +12597,11 @@
           "all_time_low": 299.0,
           "all_time_low_date": "2026-11-26",
           "history": [
+            {
+              "date": "2026-12-14",
+              "price": 479.0,
+              "available": true
+            },
             {
               "date": "2026-12-13",
               "price": 479.0,
@@ -12582,6 +12702,11 @@
           "all_time_low_date": null,
           "history": [
             {
+              "date": "2026-12-14",
+              "price": null,
+              "available": false
+            },
+            {
               "date": "2026-12-13",
               "price": null,
               "available": false
@@ -12673,7 +12798,7 @@
             }
           ],
           "last_error": {
-            "date": "2026-12-13",
+            "date": "2026-12-14",
             "error": "Could not extract price from page"
           }
         },
@@ -12685,6 +12810,11 @@
           "all_time_low_date": null,
           "history": [
             {
+              "date": "2026-12-14",
+              "price": null,
+              "available": false
+            },
+            {
               "date": "2026-12-13",
               "price": null,
               "available": false
@@ -12776,7 +12906,7 @@
             }
           ],
           "last_error": {
-            "date": "2026-12-13",
+            "date": "2026-12-14",
             "error": "Failed to fetch page after retries (HTTPError: 403 Client Error: Forbidden for url: https://www.binglee.com.au/products/samsung-tab-a11-wi-fi-6gb128gb-sm-x230nzaaxsa)"
           }
         },
@@ -12787,6 +12917,11 @@
           "all_time_low": 269.99,
           "all_time_low_date": "2026-11-28",
           "history": [
+            {
+              "date": "2026-12-14",
+              "price": 449.99,
+              "available": true
+            },
             {
               "date": "2026-12-13",
               "price": 449.99,
@@ -12887,6 +13022,11 @@
           "all_time_low_date": null,
           "history": [
             {
+              "date": "2026-12-14",
+              "price": null,
+              "available": false
+            },
+            {
               "date": "2026-12-13",
               "price": null,
               "available": false
@@ -12978,7 +13118,7 @@
             }
           ],
           "last_error": {
-            "date": "2026-12-13",
+            "date": "2026-12-14",
             "error": "Could not extract price from page"
           }
         },
@@ -12990,6 +13130,11 @@
           "all_time_low_date": "2026-11-26",
           "history": [
             {
+              "date": "2026-12-14",
+              "price": null,
+              "available": false
+            },
+            {
               "date": "2026-12-13",
               "price": null,
               "available": false
@@ -13081,7 +13226,7 @@
             }
           ],
           "last_error": {
-            "date": "2026-12-13",
+            "date": "2026-12-14",
             "error": "Failed to fetch page after retries (HTTPError: 429 Client Error: Too Many Requests for url: https://www.digitalcamerawarehouse.com.au/Samsung-Galaxy-Tab-A11-SM-X230-11-128GB-Storage-6GB-RAM-GREY-151726)"
           }
         },
@@ -13093,6 +13238,11 @@
           "all_time_low_date": null,
           "history": [
             {
+              "date": "2026-12-14",
+              "price": null,
+              "available": false
+            },
+            {
               "date": "2026-12-13",
               "price": null,
               "available": false
@@ -13184,7 +13334,7 @@
             }
           ],
           "last_error": {
-            "date": "2026-12-13",
+            "date": "2026-12-14",
             "error": "Failed to fetch page after retries (HTTPError: 403 Client Error: Forbidden for url: https://www.bunnings.com.au/samsung-galaxy-tab-a11-wi-fi-6gb-128gb-11-grey_p1047164)"
           }
         },
@@ -13196,6 +13346,11 @@
           "all_time_low_date": "2026-11-27",
           "history": [
             {
+              "date": "2026-12-14",
+              "price": null,
+              "available": false
+            },
+            {
               "date": "2026-12-13",
               "price": null,
               "available": false
@@ -13287,7 +13442,7 @@
             }
           ],
           "last_error": {
-            "date": "2026-12-13",
+            "date": "2026-12-14",
             "error": "Failed to fetch page after retries (HTTPError: 403 Client Error: Forbidden for url: https://www.woolworths.com.au/shop/productdetails/1126599271)"
           }
         }
