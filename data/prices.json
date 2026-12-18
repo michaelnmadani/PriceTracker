@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T01:38:22.422918+00:00",
+  "last_updated": "2026-12-17T23:58:01.602126+00:00",
   "entries": {
     "ad5kqspd": {
       "urls": {
@@ -6586,7 +6586,11 @@
               "price": 299.0,
               "available": true
             }
-          ]
+          ],
+          "last_error": {
+            "date": "2026-12-17",
+            "error": "Failed to fetch page after retries (HTTPError: 429 Client Error: Too Many Requests for url: https://au.elegoo.com/collections/elegoo-mercury-washing-and-curing-station/products/elegoo-wash-and-cure-station-3-0-for-resin-3d-printers)"
+          }
         }
       },
       "best_current_price": 269.0,
@@ -11394,7 +11398,11 @@
               "price": 129.95,
               "available": true
             }
-          ]
+          ],
+          "last_error": {
+            "date": "2026-12-17",
+            "error": "Failed to fetch page after retries (HTTPError: 429 Client Error: Too Many Requests for url: https://www.cityofgames.com.au/products/nintendo-switch-2-pro-controller-the-legend-of-zelda-40th-anniversary-edition)"
+          }
         }
       },
       "best_current_price": 139.95,
